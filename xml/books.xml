@@ -1,0 +1,31 @@
+<books>
+
+<!-- Children -->
+<book><title>Famous Five</title><author>Enid Blyton</author><category>Children</category><desc>Adventure of kids</desc></book>
+<book><title>Matilda</title><author>Roald Dahl</author><category>Children</category><desc>Smart girl story</desc></book>
+<book><title>Peter Pan</title><author>J.M. Barrie</author><category>Children</category><desc>Fantasy child story</desc></book>
+<book><title>Heidi</title><author>Johanna Spyri</author><category>Children</category><desc>Village girl life</desc></book>
+<book><title>Pinocchio</title><author>Carlo Collodi</author><category>Children</category><desc>Wooden boy story</desc></book>
+
+<!-- Mystery -->
+<book><title>Gone Girl</title><author>Gillian Flynn</author><category>Mystery</category><desc>Thriller mystery</desc></book>
+<book><title>The Girl with Dragon Tattoo</title><author>Larsson</author><category>Mystery</category><desc>Dark mystery</desc></book>
+<book><title>Big Little Lies</title><author>Moriarty</author><category>Mystery</category><desc>Hidden secrets</desc></book>
+<book><title>Sharp Objects</title><author>Flynn</author><category>Mystery</category><desc>Crime mystery</desc></book>
+<book><title>Rebecca</title><author>Daphne</author><category>Mystery</category><desc>Psychological mystery</desc></book>
+
+<!-- Investigation -->
+<book><title>Sherlock Holmes</title><author>Doyle</author><category>Investigation</category><desc>Detective cases</desc></book>
+<book><title>Detective Conan</title><author>Aoyama</author><category>Investigation</category><desc>Crime solving</desc></book>
+<book><title>Hercule Poirot</title><author>Christie</author><category>Investigation</category><desc>Classic detective</desc></book>
+<book><title>Inspector Gadget</title><author>Unknown</author><category>Investigation</category><desc>Fun detective</desc></book>
+<book><title>Miss Marple</title><author>Christie</author><category>Investigation</category><desc>Village detective</desc></book>
+
+<!-- Fantasy -->
+<book><title>Harry Potter</title><author>Rowling</author><category>Fantasy</category><desc>Magic world</desc></book>
+<book><title>Lord of Rings</title><author>Tolkien</author><category>Fantasy</category><desc>Epic fantasy</desc></book>
+<book><title>Hobbit</title><author>Tolkien</author><category>Fantasy</category><desc>Adventure fantasy</desc></book>
+<book><title>Narnia</title><author>Lewis</author><category>Fantasy</category><desc>Fantasy land</desc></book>
+<book><title>Eragon</title><author>Paolini</author><category>Fantasy</category><desc>Dragon story</desc></book>
+
+</books>

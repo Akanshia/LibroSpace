@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Books</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="books.html">Books</a>
+    <a href="about.html">About</a>
+</nav>
+
+<h2>Book Categories</h2>
+
+<div class="category-buttons">
+    <button onclick="filterCategory('All', event)">All</button>
+    <button onclick="filterCategory('Children', event)">Children</button>
+    <button onclick="filterCategory('Mystery', event)">Mystery</button>
+    <button onclick="filterCategory('Investigation', event)">Investigation</button>
+    <button onclick="filterCategory('Fantasy', event)">Fantasy</button>
+</div>
+
+<div id="books"></div>
+
+<div class="center">
+    <button onclick="goBack()" class="btn">Menu</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
